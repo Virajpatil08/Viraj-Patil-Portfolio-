@@ -33,8 +33,8 @@ const config = {
   githubRepo: "Viraj-Patil-Portfolio-",
 
   get ogImg() {
-    return this.site + "/assets/seo/og-image.png";
-  },
+  return this.site + "assets/seo/Screenshot%202026-12-19%20204925.png";
+},
   resume: "https://drive.google.com/drive/folders/1kjLxUxJHzJPs3eGMFwnTPWkwAPIHNxah?usp=drive_link",
   social: {
     linkedin: "https://www.linkedin.com/in/viraj-patil-082b4618b/",
