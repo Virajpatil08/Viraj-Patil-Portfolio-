@@ -45,8 +45,6 @@ export const metadata: Metadata = {
     images: [
       {
         url: config.ogImg,
-        width: 800,
-        height: 600,
         alt: "Viraj Patil - Frontend Software Engineer",
       },
     ],
